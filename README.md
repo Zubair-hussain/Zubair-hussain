@@ -121,11 +121,11 @@
 ## 🆕 Latest Repositories
 
 <!--START_SECTION:repos-->
+- [TrainGuard-10M](https://github.com/Zubair-hussain/TrainGuard-10M) - 10 million rows of synthetic ML training telemetry with a PyTorch Conv1d + GRU model for training failure, OOM and anomaly prediction `Jupyter Notebook`
 - [Pixel-Forge-Stock](https://github.com/Zubair-hussain/Pixel-Forge-Stock) - Photography sample dataset, conditional diffusion pipeline and transparent restoration benchmarks. `Python`
 - [agenttrace-bench-rs](https://github.com/Zubair-hussain/agenttrace-bench-rs) - No description yet `Rust`
 - [BoroughDrive](https://github.com/Zubair-hussain/BoroughDrive) - NYC fleet simulation with Tesla-inspired 3D navigation, synthetic GPS data, route playback and ETA prediction. `HTML`
 - [AgentPulse-5G-AI-Agent-Failure-Prediction](https://github.com/Zubair-hussain/AgentPulse-5G-AI-Agent-Failure-Prediction) - AI agent failure prediction: synthetic telemetry dataset, portable CPU model, reproducible benchmarks and live Hugging Face demo. `Python`
-- [trendcast-time-series-forecasting](https://github.com/Zubair-hussain/trendcast-time-series-forecasting) - No description yet `JavaScript`
 <!--END_SECTION:repos-->
 
 <div align="center">
