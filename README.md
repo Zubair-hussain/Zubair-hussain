@@ -121,11 +121,11 @@
 ## 🆕 Latest Repositories
 
 <!--START_SECTION:repos-->
+- [sightline-og](https://github.com/Zubair-hussain/sightline-og) - Free OG image generator with a 1 MB model: type a page title, get a 1200 x 630 Open Graph image with exact text. Runs in the browser, Node.js and Python. `TypeScript`
+- [Zubair-hussain.github.io](https://github.com/Zubair-hussain/Zubair-hussain.github.io) - Root of zubair-hussain.github.io
 - [clickcrowd](https://github.com/Zubair-hussain/clickcrowd) - Free title tag tester for SEO: a 52M-parameter model trained on real headline A/B tests predicts CTR, and 10,000 simulated searchers show the clicks `TypeScript`
 - [FENVYR](https://github.com/Zubair-hussain/FENVYR) - A free, open-source coding assistant that runs on your own computer: finds and fixes errors, draws pictures and makes short films. No account, no cloud. `Rust`
 - [Clearhaul](https://github.com/Zubair-hussain/Clearhaul) - No description yet `TypeScript`
-- [TrainGuard-10M](https://github.com/Zubair-hussain/TrainGuard-10M) - 10 million rows of synthetic ML training telemetry with a PyTorch Conv1d + GRU model for training failure, OOM and anomaly prediction `Jupyter Notebook`
-- [Pixel-Forge-Stock](https://github.com/Zubair-hussain/Pixel-Forge-Stock) - Photography sample dataset, conditional diffusion pipeline and transparent restoration benchmarks. `Python`
 <!--END_SECTION:repos-->
 
 <div align="center">
